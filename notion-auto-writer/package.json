@@ -1,0 +1,13 @@
+{
+  "name": "notion-auto-writer",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/run_weekly.mjs"
+  },
+  "dependencies": {
+    "@notionhq/client": "^2.2.14",
+    "openai": "^4.67.1",
+    "dayjs": "^1.11.10"
+  }
+}
